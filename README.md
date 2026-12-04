@@ -39,4 +39,3 @@ To enable it on GitHub:
 Copyright (c) 2026 Wijaya Kusuma. All rights reserved.
 
 Licensed under the [MIT License](LICENSE).
-"# Sudoku_Odyssey" 
